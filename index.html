@@ -1,0 +1,1231 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+<head>
+  <!-- ============================================ -->
+  <!-- MKT572 Personal Branding Portfolio           -->
+  <!-- ============================================ -->
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <!-- SEO Meta Tags -->
+  <title>Nia Mawar | Marketing Student & Brand Strategist | Personal Branding Portfolio</title>
+  <meta name="description" content="Personal branding portfolio of Nia Mawar — Marketing Student & Brand Strategist passionate about brand storytelling, digital marketing, and creative campaigns. Explore projects, skills, and insights.">
+  <meta name="keywords" content="Nia Mawar, marketing student, brand strategist, digital marketing, personal branding, portfolio, content creator, Malaysia">
+  <meta name="author" content="Nia Mawar">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://niamawar.dev/">
+  <meta property="og:title" content="Nia Mawar | Marketing Student & Brand Strategist">
+  <meta property="og:description" content="Personal branding portfolio of Nia Mawar — Marketing Student & Brand Strategist passionate about brand storytelling and creative campaigns.">
+  <meta property="og:image" content="https://niamawar.dev/assets/images/og-image.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://niamawar.dev/">
+  <meta name="twitter:title" content="Nia Mawar | Marketing Student & Brand Strategist">
+  <meta name="twitter:description" content="Personal branding portfolio of Nia Mawar — Marketing Student & Brand Strategist passionate about brand storytelling and creative campaigns.">
+  <meta name="twitter:image" content="https://niamawar.dev/assets/images/og-image.png">
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://niamawar.dev/">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/images/favicon.svg">
+
+  <!-- Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- AOS Animation Library -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: { DEFAULT: '#DB2777', light: '#EC4899', dark: '#BE185D' },
+            secondary: '#0F172A',
+            accent: '#C084FC',
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          animation: {
+            'fade-in': 'fadeIn 0.6s ease-out',
+            'slide-up': 'slideUp 0.6s ease-out',
+          },
+          keyframes: {
+            fadeIn: {
+              '0%': { opacity: '0' },
+              '100%': { opacity: '1' },
+            },
+            slideUp: {
+              '0%': { opacity: '0', transform: 'translateY(20px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' },
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-white dark:bg-[#0F172A] text-[#1E293B] dark:text-[#F8FAFC] transition-colors duration-300">
+
+  <!-- ============================================ -->
+  <!-- NAVIGATION                                    -->
+  <!-- ============================================ -->
+  <nav id="navbar" class="nav-blur fixed top-0 left-0 right-0 z-50 transition-shadow duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 lg:h-20">
+        <!-- Logo -->
+        <a href="#home" class="flex items-center space-x-2">
+          <span class="text-2xl font-extrabold gradient-text">NM.</span>
+        </a>
+
+        <!-- Desktop Links -->
+        <div class="hidden lg:flex items-center space-x-8">
+          <a href="#home" class="nav-link active text-sm font-medium text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors">Home</a>
+          <a href="#about" class="nav-link text-sm font-medium text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors">About</a>
+          <a href="#resume" class="nav-link text-sm font-medium text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors">Resume</a>
+          <a href="#portfolio" class="nav-link text-sm font-medium text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors">Portfolio</a>
+          <a href="#blog" class="nav-link text-sm font-medium text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors">Blog</a>
+          <a href="#contact" class="nav-link text-sm font-medium text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors">Contact</a>
+
+          <!-- Theme Toggle -->
+          <button id="theme-toggle" aria-label="Toggle dark mode" class="p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+            <i id="theme-icon" class="fas fa-moon text-lg text-gray-700 dark:text-gray-300"></i>
+          </button>
+
+          <!-- Download CV -->
+          <a href="#" class="inline-flex items-center px-5 py-2.5 text-sm font-semibold text-white bg-primary hover:bg-primary-dark rounded-full transition-all duration-300 hover:shadow-lg hover:shadow-primary/25">
+            <i class="fas fa-download mr-2"></i> CV
+          </a>
+        </div>
+
+        <!-- Mobile: Hamburger + Theme Toggle -->
+        <div class="flex lg:hidden items-center space-x-3">
+          <button id="theme-toggle-mobile" aria-label="Toggle dark mode" class="p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+            <i id="theme-icon-mobile" class="fas fa-moon text-lg text-gray-700 dark:text-gray-300"></i>
+          </button>
+          <button id="mobile-menu-btn" aria-label="Open menu" class="p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+            <i class="fas fa-bars text-xl text-gray-700 dark:text-gray-300"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-gray-100 dark:border-gray-800 bg-white/95 dark:bg-[#0F172A]/95 backdrop-blur-xl">
+      <div class="px-4 py-4 space-y-2">
+        <a href="#home" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-medium text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors">Home</a>
+        <a href="#about" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-medium text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors">About</a>
+        <a href="#resume" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-medium text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors">Resume</a>
+        <a href="#portfolio" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-medium text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors">Portfolio</a>
+        <a href="#blog" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-medium text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors">Blog</a>
+        <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-medium text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors">Contact</a>
+        <a href="#" class="block mx-4 mt-3 px-5 py-3 text-center text-sm font-semibold text-white bg-primary hover:bg-primary-dark rounded-full transition-all">
+          <i class="fas fa-download mr-2"></i> Download CV
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================================ -->
+  <!-- HERO SECTION                                  -->
+  <!-- ============================================ -->
+  <section id="home" class="gradient-bg-hero relative min-h-screen flex items-center pt-20 overflow-hidden">
+    <!-- Background pattern -->
+    <div class="hero-pattern absolute inset-0 opacity-50"></div>
+
+    <!-- Decorative blobs -->
+    <div class="absolute top-20 left-10 w-72 h-72 bg-primary/10 rounded-full blur-3xl"></div>
+    <div class="absolute bottom-20 right-10 w-96 h-96 bg-accent/10 rounded-full blur-3xl"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-32">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+        <!-- Text Content -->
+        <div class="order-2 lg:order-1" data-aos="fade-right" data-aos-duration="800">
+          <div class="inline-flex items-center px-3 py-1 mb-6 text-sm font-medium text-primary bg-primary/10 rounded-full">
+            <span class="w-2 h-2 bg-primary rounded-full mr-2 pulse"></span>
+            Available for Opportunities
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-extrabold leading-tight mb-4">
+            Hi, I'm <br>
+            <span class="gradient-text">Nia Mawar</span>
+          </h1>
+
+          <p class="text-xl sm:text-2xl text-gray-600 dark:text-gray-400 font-medium mb-3">
+            Marketing Student & Brand Strategist
+          </p>
+
+          <p class="text-lg text-gray-600 dark:text-gray-400 mb-8 max-w-lg leading-relaxed">
+            Passionate about brand storytelling, digital marketing strategies, and creating impactful campaigns. I blend creativity with strategic thinking to help brands connect authentically with their audience.
+          </p>
+
+          <div class="flex flex-wrap gap-4">
+            <a href="#" class="inline-flex items-center px-8 py-3.5 text-base font-semibold text-white bg-primary hover:bg-primary-dark rounded-full transition-all duration-300 hover:shadow-xl hover:shadow-primary/25 hover:-translate-y-0.5">
+              <i class="fas fa-download mr-2"></i> Download CV
+            </a>
+            <a href="#portfolio" class="inline-flex items-center px-8 py-3.5 text-base font-semibold text-primary border-2 border-primary/30 hover:border-primary rounded-full transition-all duration-300 hover:shadow-lg hover:-translate-y-0.5">
+              <i class="fas fa-briefcase mr-2"></i> View Portfolio
+            </a>
+          </div>
+
+          <!-- Social proof -->
+          <div class="flex items-center gap-6 mt-10 pt-8 border-t border-gray-200 dark:border-gray-700">
+            <div class="text-center">
+              <span class="block text-2xl font-bold text-primary counter-value" data-target="15" data-suffix="+">0+</span>
+              <span class="text-sm text-gray-500 dark:text-gray-400">Campaigns</span>
+            </div>
+            <div class="text-center">
+              <span class="block text-2xl font-bold text-primary counter-value" data-target="8" data-suffix="+">0+</span>
+              <span class="text-sm text-gray-500 dark:text-gray-400">Brands</span>
+            </div>
+            <div class="text-center">
+              <span class="block text-2xl font-bold text-primary counter-value" data-target="2" data-suffix="+">0+</span>
+              <span class="text-sm text-gray-500 dark:text-gray-400">Years Exp.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Profile Photo -->
+        <div class="order-1 lg:order-2 flex justify-center lg:justify-end" data-aos="fade-left" data-aos-duration="800" data-aos-delay="200">
+          <div class="relative">
+            <div class="profile-glow w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96 rounded-full overflow-hidden border-4 border-white dark:border-gray-700 shadow-2xl">
+              <img src="https://picsum.photos/400/400?random=99" alt="Nia Mawar - Professional Profile Photo" class="w-full h-full object-cover" loading="eager">
+            </div>
+            <!-- Floating badge -->
+            <div class="absolute -bottom-2 -right-2 glass px-5 py-2.5 rounded-2xl shadow-lg">
+              <div class="flex items-center gap-2">
+                <span class="w-3 h-3 bg-green-500 rounded-full pulse"></span>
+                <span class="text-sm font-semibold text-gray-700 dark:text-gray-200">Open to Internship</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-gray-400 dark:text-gray-500">
+      <span class="text-xs font-medium tracking-widest uppercase">Scroll</span>
+      <i class="fas fa-chevron-down text-sm float"></i>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- ABOUT SECTION                                 -->
+  <!-- ============================================ -->
+  <section id="about" class="py-20 lg:py-28 bg-white dark:bg-[#0F172A]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="text-center mb-16" data-aos="fade-up">
+        <span class="inline-block px-4 py-1.5 text-sm font-semibold text-primary bg-primary/10 rounded-full mb-4">About Me</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold mb-4">
+          Get To <span class="gradient-text">Know Me</span>
+        </h2>
+        <p class="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto text-lg">
+          A passionate marketing student dedicated to continuous growth, brand storytelling, and creating impactful marketing campaigns.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-10 lg:gap-16">
+        <!-- Left: Introduction -->
+        <div data-aos="fade-right">
+          <div class="glass rounded-2xl p-8 lg:p-10 hover-lift">
+            <h3 class="text-2xl font-bold mb-6 flex items-center gap-3">
+              <span class="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
+                <i class="fas fa-user text-primary"></i>
+              </span>
+              Personal Introduction
+            </h3>
+            <p class="text-gray-600 dark:text-gray-400 leading-relaxed mb-4">
+              I'm Nia Mawar, a dedicated Marketing student with a strong passion for brand strategy, digital marketing, and creative storytelling. My journey in marketing started from a curiosity about consumer behavior and has grown into a deep commitment to building meaningful brand experiences.
+            </p>
+            <p class="text-gray-600 dark:text-gray-400 leading-relaxed">
+              I believe in the power of authentic branding, data-driven marketing decisions, and creative campaigns that resonate with audiences. Every project I undertake is an opportunity to learn, innovate, and deliver results.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right: Values & Strengths -->
+        <div data-aos="fade-left">
+          <!-- Career Objective -->
+          <div class="glass rounded-2xl p-8 mb-6 hover-lift">
+            <h3 class="text-xl font-bold mb-3 flex items-center gap-3">
+              <span class="w-10 h-10 rounded-xl bg-accent/10 flex items-center justify-center">
+                <i class="fas fa-bullseye text-accent"></i>
+              </span>
+              Career Objective
+            </h3>
+            <p class="text-gray-600 dark:text-gray-400 leading-relaxed">
+              To leverage my knowledge in marketing, branding, and digital strategy to help businesses build meaningful connections with their target audience, while continuously growing as a marketing professional.
+            </p>
+          </div>
+
+          <!-- Professional Values -->
+          <div class="glass rounded-2xl p-8 hover-lift">
+            <h3 class="text-xl font-bold mb-5 flex items-center gap-3">
+              <span class="w-10 h-10 rounded-xl bg-green-500/10 flex items-center justify-center">
+                <i class="fas fa-star text-green-500"></i>
+              </span>
+              Professional Values
+            </h3>
+            <div class="space-y-3">
+              <div class="flex items-center gap-3 text-gray-600 dark:text-gray-400">
+                <i class="fas fa-check-circle text-green-500"></i>
+                <span>Integrity & Honesty</span>
+              </div>
+              <div class="flex items-center gap-3 text-gray-600 dark:text-gray-400">
+                <i class="fas fa-check-circle text-green-500"></i>
+                <span>Continuous Learning</span>
+              </div>
+              <div class="flex items-center gap-3 text-gray-600 dark:text-gray-400">
+                <i class="fas fa-check-circle text-green-500"></i>
+                <span>User-First Mindset</span>
+              </div>
+              <div class="flex items-center gap-3 text-gray-600 dark:text-gray-400">
+                <i class="fas fa-check-circle text-green-500"></i>
+                <span>Collaboration & Teamwork</span>
+              </div>
+              <div class="flex items-center gap-3 text-gray-600 dark:text-gray-400">
+                <i class="fas fa-check-circle text-green-500"></i>
+                <span>Attention to Detail</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Soft Skills & Strengths Cards -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-10" data-aos="fade-up" data-aos-delay="200">
+        <!-- Communication -->
+        <div class="glass rounded-2xl p-6 text-center hover-lift">
+          <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center">
+            <i class="fas fa-comments text-2xl text-primary"></i>
+          </div>
+          <h4 class="font-bold text-lg mb-2">Communication</h4>
+          <p class="text-sm text-gray-500 dark:text-gray-400">Clear and effective in both written and verbal communication</p>
+        </div>
+        <!-- Leadership -->
+        <div class="glass rounded-2xl p-6 text-center hover-lift">
+          <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-purple-100 dark:bg-purple-900/30 flex items-center justify-center">
+            <i class="fas fa-crown text-2xl text-purple-500"></i>
+          </div>
+          <h4 class="font-bold text-lg mb-2">Leadership</h4>
+          <p class="text-sm text-gray-500 dark:text-gray-400">Guiding teams with vision and empowering others to excel</p>
+        </div>
+        <!-- Problem Solving -->
+        <div class="glass rounded-2xl p-6 text-center hover-lift">
+          <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-amber-100 dark:bg-amber-900/30 flex items-center justify-center">
+            <i class="fas fa-lightbulb text-2xl text-amber-500"></i>
+          </div>
+          <h4 class="font-bold text-lg mb-2">Problem Solving</h4>
+          <p class="text-sm text-gray-500 dark:text-gray-400">Analytical thinker with creative solutions to complex challenges</p>
+        </div>
+        <!-- Time Management -->
+        <div class="glass rounded-2xl p-6 text-center hover-lift">
+          <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-green-100 dark:bg-green-900/30 flex items-center justify-center">
+            <i class="fas fa-clock text-2xl text-green-500"></i>
+          </div>
+          <h4 class="font-bold text-lg mb-2">Time Management</h4>
+          <p class="text-sm text-gray-500 dark:text-gray-400">Efficiently prioritizing tasks to meet deadlines consistently</p>
+        </div>
+      </div>
+
+      <!-- Education Summary -->
+      <div class="mt-16" data-aos="fade-up">
+        <div class="glass rounded-2xl p-8 lg:p-10">
+          <h3 class="text-2xl font-bold mb-8 flex items-center gap-3">
+            <span class="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
+              <i class="fas fa-graduation-cap text-primary"></i>
+            </span>
+            Education Summary
+          </h3>
+          <div class="grid md:grid-cols-3 gap-6">
+            <div class="text-center p-6 rounded-xl bg-gray-50 dark:bg-gray-800/50 hover-lift">
+              <span class="text-3xl font-extrabold gradient-text block mb-1">SPM</span>
+              <span class="text-sm text-gray-500 dark:text-gray-400">Secondary Education</span>
+              <p class="text-xs text-gray-400 dark:text-gray-500 mt-2">Excellent Results</p>
+            </div>
+            <div class="text-center p-6 rounded-xl bg-gray-50 dark:bg-gray-800/50 hover-lift">
+              <span class="text-3xl font-extrabold gradient-text block mb-1">Diploma</span>
+              <span class="text-sm text-gray-500 dark:text-gray-400">Marketing</span>
+              <p class="text-xs text-gray-400 dark:text-gray-500 mt-2">Current CGPA: 3.75</p>
+            </div>
+            <div class="text-center p-6 rounded-xl bg-gray-50 dark:bg-gray-800/50 hover-lift">
+              <span class="text-3xl font-extrabold gradient-text block mb-1">Degree</span>
+              <span class="text-sm text-gray-500 dark:text-gray-400">Marketing (Hons)</span>
+              <p class="text-xs text-gray-400 dark:text-gray-500 mt-2">In Progress</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- RESUME SECTION                                -->
+  <!-- ============================================ -->
+  <section id="resume" class="py-20 lg:py-28 bg-gray-50/50 dark:bg-gray-900/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="text-center mb-16" data-aos="fade-up">
+        <span class="inline-block px-4 py-1.5 text-sm font-semibold text-primary bg-primary/10 rounded-full mb-4">Resume</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold mb-4">
+          My <span class="gradient-text">Qualifications</span>
+        </h2>
+        <p class="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto text-lg">
+          A comprehensive overview of my education, experience, skills, and achievements.
+        </p>
+      </div>
+
+      <!-- Education Timeline -->
+      <div class="mb-20" data-aos="fade-up">
+        <h3 class="text-2xl font-bold mb-10 flex items-center gap-3">
+          <span class="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
+            <i class="fas fa-graduation-cap text-primary"></i>
+          </span>
+          Education
+        </h3>
+
+        <div class="relative">
+          <!-- Timeline Line (hidden on mobile) -->
+          <div class="timeline-line hidden lg:block"></div>
+
+          <div class="space-y-8">
+            <!-- Degree -->
+            <div class="relative flex flex-col lg:flex-row items-center gap-6 lg:gap-12">
+              <div class="hidden lg:block lg:w-1/2"></div>
+              <div class="hidden lg:block timeline-dot"></div>
+              <div class="lg:w-1/2 glass rounded-2xl p-6 lg:p-8 hover-lift w-full">
+                <span class="inline-block px-3 py-1 text-xs font-semibold text-primary bg-primary/10 rounded-full mb-3">2024 - Present</span>
+                <h4 class="text-lg font-bold mb-1">Bachelor of Marketing (Hons)</h4>
+                <p class="text-primary font-medium mb-2">Universiti Teknologi MARA (UiTM)</p>
+                <p class="text-sm text-gray-500 dark:text-gray-400">Specializing in brand management and digital marketing strategy. Active in marketing clubs and competitions.</p>
+              </div>
+            </div>
+
+            <!-- Diploma -->
+            <div class="relative flex flex-col lg:flex-row items-center gap-6 lg:gap-12">
+              <div class="lg:w-1/2 glass rounded-2xl p-6 lg:p-8 hover-lift w-full text-left lg:text-right">
+                <span class="inline-block px-3 py-1 text-xs font-semibold text-primary bg-primary/10 rounded-full mb-3">2021 - 2024</span>
+                <h4 class="text-lg font-bold mb-1">Diploma in Marketing</h4>
+                <p class="text-primary font-medium mb-2">Universiti Teknologi MARA (UiTM)</p>
+                <p class="text-sm text-gray-500 dark:text-gray-400">CGPA: 3.75 | Dean's List Award recipient. Focused on marketing fundamentals, consumer behavior, and brand communication.</p>
+              </div>
+              <div class="hidden lg:block timeline-dot"></div>
+              <div class="hidden lg:block lg:w-1/2"></div>
+            </div>
+
+            <!-- SPM -->
+            <div class="relative flex flex-col lg:flex-row items-center gap-6 lg:gap-12">
+              <div class="hidden lg:block lg:w-1/2"></div>
+              <div class="hidden lg:block timeline-dot"></div>
+              <div class="lg:w-1/2 glass rounded-2xl p-6 lg:p-8 hover-lift w-full">
+                <span class="inline-block px-3 py-1 text-xs font-semibold text-primary bg-primary/10 rounded-full mb-3">2016 - 2020</span>
+                <h4 class="text-lg font-bold mb-1">Sijil Pelajaran Malaysia (SPM)</h4>
+                <p class="text-primary font-medium mb-2">SMK Putrajaya</p>
+                <p class="text-sm text-gray-500 dark:text-gray-400">Achieved excellent results with distinction in Mathematics and Science subjects.</p>
+              </div>
+            </div>
+
+            <!-- Certifications -->
+            <div class="relative flex flex-col lg:flex-row items-center gap-6 lg:gap-12">
+              <div class="lg:w-1/2 glass rounded-2xl p-6 lg:p-8 hover-lift w-full text-left lg:text-right">
+                <span class="inline-block px-3 py-1 text-xs font-semibold text-accent bg-accent/10 rounded-full mb-3">Certifications</span>
+                <h4 class="text-lg font-bold mb-1">Professional Certifications</h4>
+                <p class="text-primary font-medium mb-2">Various Platforms</p>
+                <p class="text-sm text-gray-500 dark:text-gray-400">Google Digital Marketing, HubSpot Content Marketing, and various marketing certifications.</p>
+              </div>
+              <div class="hidden lg:block timeline-dot"></div>
+              <div class="hidden lg:block lg:w-1/2"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Experience Timeline -->
+      <div class="mb-20" data-aos="fade-up">
+        <h3 class="text-2xl font-bold mb-10 flex items-center gap-3">
+          <span class="w-10 h-10 rounded-xl bg-accent/10 flex items-center justify-center">
+            <i class="fas fa-briefcase text-accent"></i>
+          </span>
+          Experience
+        </h3>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Internship -->
+          <div class="glass rounded-2xl p-6 hover-lift">
+            <span class="inline-block px-3 py-1 text-xs font-semibold text-green-600 bg-green-100 dark:bg-green-900/30 rounded-full mb-4">2024</span>
+            <h4 class="font-bold mb-1">Digital Marketing Intern</h4>
+            <p class="text-sm text-primary font-medium mb-3">Brand Agency Malaysia</p>
+            <p class="text-xs text-gray-500 dark:text-gray-400">Assisted in social media campaign planning, content creation, and market research for client brands.</p>
+          </div>
+          <!-- Freelance -->
+          <div class="glass rounded-2xl p-6 hover-lift">
+            <span class="inline-block px-3 py-1 text-xs font-semibold text-purple-600 bg-purple-100 dark:bg-purple-900/30 rounded-full mb-4">2023 - Present</span>
+            <h4 class="font-bold mb-1">Freelance Content Creator</h4>
+            <p class="text-sm text-primary font-medium mb-3">Self-Employed</p>
+            <p class="text-xs text-gray-500 dark:text-gray-400">Created social media content and managed brand accounts for small businesses. Developed engaging visual and written content.</p>
+          </div>
+          <!-- Part-time -->
+          <div class="glass rounded-2xl p-6 hover-lift">
+            <span class="inline-block px-3 py-1 text-xs font-semibold text-amber-600 bg-amber-100 dark:bg-amber-900/30 rounded-full mb-4">2022 - 2023</span>
+            <h4 class="font-bold mb-1">Sales Promoter (Part-Time)</h4>
+            <p class="text-sm text-primary font-medium mb-3">Retail Brand Events</p>
+            <p class="text-xs text-gray-500 dark:text-gray-400">Promoted products at retail events, engaged customers, and gained hands-on experience in consumer behavior.</p>
+          </div>
+          <!-- Volunteer -->
+          <div class="glass rounded-2xl p-6 hover-lift">
+            <span class="inline-block px-3 py-1 text-xs font-semibold text-pink-600 bg-pink-100 dark:bg-pink-900/30 rounded-full mb-4">2023</span>
+            <h4 class="font-bold mb-1">Volunteer Event Coordinator</h4>
+            <p class="text-sm text-primary font-medium mb-3">Community Program</p>
+            <p class="text-xs text-gray-500 dark:text-gray-400">Organized community outreach events and managed social media promotion for a local charity organization.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skills -->
+      <div class="mb-20" id="skills" data-aos="fade-up">
+        <h3 class="text-2xl font-bold mb-10 flex items-center gap-3">
+          <span class="w-10 h-10 rounded-xl bg-purple-500/10 flex items-center justify-center">
+            <i class="fas fa-chart-pie text-purple-500"></i>
+          </span>
+          Skills
+        </h3>
+
+        <div class="grid md:grid-cols-2 gap-10">
+          <!-- Marketing Skills -->
+          <div class="glass rounded-2xl p-8">
+            <h4 class="text-lg font-bold mb-6 flex items-center gap-2">
+              <i class="fas fa-bullhorn text-primary"></i> Marketing Skills
+            </h4>
+            <div class="space-y-5">
+              <div>
+                <div class="flex justify-between text-sm font-medium mb-1.5">
+                  <span>Digital Marketing</span>
+                  <span class="text-primary">90%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" data-width="90%" style="width: 0%"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-sm font-medium mb-1.5">
+                  <span>Social Media Management</span>
+                  <span class="text-primary">95%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" data-width="95%" style="width: 0%"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-sm font-medium mb-1.5">
+                  <span>Content Creation</span>
+                  <span class="text-primary">85%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" data-width="85%" style="width: 0%"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-sm font-medium mb-1.5">
+                  <span>Market Research</span>
+                  <span class="text-primary">80%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" data-width="80%" style="width: 0%"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-sm font-medium mb-1.5">
+                  <span>Brand Strategy</span>
+                  <span class="text-primary">75%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" data-width="75%" style="width: 0%"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Professional Skills -->
+          <div class="glass rounded-2xl p-8">
+            <h4 class="text-lg font-bold mb-6 flex items-center gap-2">
+              <i class="fas fa-user-tie text-accent"></i> Professional Skills
+            </h4>
+            <div class="space-y-5">
+              <div>
+                <div class="flex justify-between text-sm font-medium mb-1.5">
+                  <span>Leadership</span>
+                  <span class="text-accent">80%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" data-width="80%" style="width: 0%; background: linear-gradient(90deg, var(--accent), #E879F9)"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-sm font-medium mb-1.5">
+                  <span>Communication</span>
+                  <span class="text-accent">90%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" data-width="90%" style="width: 0%; background: linear-gradient(90deg, var(--accent), #E879F9)"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-sm font-medium mb-1.5">
+                  <span>Teamwork</span>
+                  <span class="text-accent">95%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" data-width="95%" style="width: 0%; background: linear-gradient(90deg, var(--accent), #818CF8)"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-sm font-medium mb-1.5">
+                  <span>Problem Solving</span>
+                  <span class="text-accent">85%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" data-width="85%" style="width: 0%; background: linear-gradient(90deg, var(--accent), #818CF8)"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-sm font-medium mb-1.5">
+                  <span>Time Management</span>
+                  <span class="text-accent">88%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" data-width="88%" style="width: 0%; background: linear-gradient(90deg, var(--accent), #818CF8)"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Marketing Badges -->
+        <div class="flex flex-wrap gap-2 mt-8">
+          <span class="px-4 py-2 text-sm font-medium bg-primary/10 text-primary rounded-full">Digital Marketing</span>
+          <span class="px-4 py-2 text-sm font-medium bg-primary/10 text-primary rounded-full">Social Media</span>
+          <span class="px-4 py-2 text-sm font-medium bg-primary/10 text-primary rounded-full">Content Creation</span>
+          <span class="px-4 py-2 text-sm font-medium bg-primary/10 text-primary rounded-full">Brand Strategy</span>
+          <span class="px-4 py-2 text-sm font-medium bg-primary/10 text-primary rounded-full">Market Research</span>
+          <span class="px-4 py-2 text-sm font-medium bg-primary/10 text-primary rounded-full">SEO</span>
+          <span class="px-4 py-2 text-sm font-medium bg-accent/10 text-accent rounded-full">Canva</span>
+          <span class="px-4 py-2 text-sm font-medium bg-accent/10 text-accent rounded-full">CapCut</span>
+          <span class="px-4 py-2 text-sm font-medium bg-accent/10 text-accent rounded-full">Google Analytics</span>
+          <span class="px-4 py-2 text-sm font-medium bg-accent/10 text-accent rounded-full">Meta Business Suite</span>
+        </div>
+      </div>
+
+      <!-- Achievements -->
+      <div data-aos="fade-up">
+        <h3 class="text-2xl font-bold mb-10 flex items-center gap-3">
+          <span class="w-10 h-10 rounded-xl bg-amber-500/10 flex items-center justify-center">
+            <i class="fas fa-trophy text-amber-500"></i>
+          </span>
+          Achievements
+        </h3>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Dean's List -->
+          <div class="glass rounded-2xl p-6 text-center hover-lift">
+            <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-amber-100 dark:bg-amber-900/30 flex items-center justify-center">
+              <i class="fas fa-medal text-2xl text-amber-500"></i>
+            </div>
+            <h4 class="font-bold mb-2">Dean's List</h4>
+            <p class="text-sm text-gray-500 dark:text-gray-400">Multiple semesters on the Dean's List for academic excellence (CGPA 3.75)</p>
+          </div>
+          <!-- Competition -->
+          <div class="glass rounded-2xl p-6 text-center hover-lift">
+            <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-pink-100 dark:bg-pink-900/30 flex items-center justify-center">
+              <i class="fas fa-trophy text-2xl text-pink-500"></i>
+            </div>
+            <h4 class="font-bold mb-2">Marketing Competition Finalist</h4>
+            <p class="text-sm text-gray-500 dark:text-gray-400">Top 5 finalist in the National Marketing Challenge 2024 competition</p>
+          </div>
+          <!-- Certification -->
+          <div class="glass rounded-2xl p-6 text-center hover-lift">
+            <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-green-100 dark:bg-green-900/30 flex items-center justify-center">
+              <i class="fas fa-certificate text-2xl text-green-500"></i>
+            </div>
+            <h4 class="font-bold mb-2">Google Digital Marketing</h4>
+            <p class="text-sm text-gray-500 dark:text-gray-400">Professional Certificate in Digital Marketing from Google via Coursera</p>
+          </div>
+          <!-- Award -->
+          <div class="glass rounded-2xl p-6 text-center hover-lift">
+            <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-purple-100 dark:bg-purple-900/30 flex items-center justify-center">
+              <i class="fas fa-award text-2xl text-purple-500"></i>
+            </div>
+            <h4 class="font-bold mb-2">Best Campaign Award</h4>
+            <p class="text-sm text-gray-500 dark:text-gray-400">Awarded Best Marketing Campaign for innovative brand strategy project</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- PORTFOLIO SECTION                             -->
+  <!-- ============================================ -->
+  <section id="portfolio" class="py-20 lg:py-28 bg-white dark:bg-[#0F172A]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="text-center mb-16" data-aos="fade-up">
+        <span class="inline-block px-4 py-1.5 text-sm font-semibold text-primary bg-primary/10 rounded-full mb-4">Portfolio</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold mb-4">
+          Featured <span class="gradient-text">Projects</span>
+        </h2>
+        <p class="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto text-lg">
+          A showcase of my best marketing campaigns, brand projects, and creative content work.
+        </p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="flex flex-wrap justify-center gap-3 mb-12" data-aos="fade-up" data-aos-delay="100">
+        <button class="filter-btn active px-6 py-2.5 text-sm font-semibold rounded-full border-2 border-gray-200 dark:border-gray-700 hover:border-primary transition-all" data-filter="all">All</button>
+        <button class="filter-btn px-6 py-2.5 text-sm font-semibold rounded-full border-2 border-gray-200 dark:border-gray-700 hover:border-primary transition-all" data-filter="campaign">Campaigns</button>
+        <button class="filter-btn px-6 py-2.5 text-sm font-semibold rounded-full border-2 border-gray-200 dark:border-gray-700 hover:border-primary transition-all" data-filter="social">Social Media</button>
+        <button class="filter-btn px-6 py-2.5 text-sm font-semibold rounded-full border-2 border-gray-200 dark:border-gray-700 hover:border-primary transition-all" data-filter="branding">Branding</button>
+        <button class="filter-btn px-6 py-2.5 text-sm font-semibold rounded-full border-2 border-gray-200 dark:border-gray-700 hover:border-primary transition-all" data-filter="academic">Academic</button>
+        <button class="filter-btn px-6 py-2.5 text-sm font-semibold rounded-full border-2 border-gray-200 dark:border-gray-700 hover:border-primary transition-all" data-filter="freelance">Freelance</button>
+      </div>
+
+      <!-- Project Cards Grid -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+        <!-- Project 1: Campaign -->
+        <div class="project-card glass rounded-2xl overflow-hidden hover-lift transition-all duration-300" data-category="campaign" data-aos="fade-up" data-aos-delay="0">
+          <div class="h-48 overflow-hidden">
+            <img src="https://picsum.photos/600/400?random=10" alt="Brand Campaign" class="w-full h-full object-cover" loading="lazy">
+          </div>
+          <div class="p-6">
+            <span class="inline-block px-3 py-1 text-xs font-semibold text-primary bg-primary/10 rounded-full mb-3">Campaign</span>
+            <h4 class="text-lg font-bold mb-2">Beauty Brand Launch Campaign</h4>
+            <p class="text-sm text-gray-500 dark:text-gray-400 mb-3">A comprehensive 360° marketing campaign for a local beauty brand, including social media strategy and influencer outreach.</p>
+            <div class="flex flex-wrap gap-1.5 mb-4">
+              <span class="text-xs px-2 py-1 bg-gray-100 dark:bg-gray-800 rounded-md">Social Media</span>
+              <span class="text-xs px-2 py-1 bg-gray-100 dark:bg-gray-800 rounded-md">Influencer Marketing</span>
+              <span class="text-xs px-2 py-1 bg-gray-100 dark:bg-gray-800 rounded-md">Content Strategy</span>
+            </div>
+            <h5 class="text-xs font-semibold text-gray-600 dark:text-gray-400 mb-2">Key Results:</h5>
+            <ul class="text-xs text-gray-500 dark:text-gray-400 space-y-1 mb-4">
+              <li><i class="fas fa-check text-green-500 mr-1"></i> 50K+ social reach</li>
+              <li><i class="fas fa-check text-green-500 mr-1"></i> 15% engagement rate</li>
+              <li><i class="fas fa-check text-green-500 mr-1"></i> 10 brand collabs</li>
+            </ul>
+            <div class="flex gap-3">
+              <a href="#" class="flex-1 text-center px-4 py-2 text-sm font-semibold text-primary border-2 border-primary/30 hover:border-primary rounded-lg transition-all">
+                <i class="fas fa-file-alt mr-1"></i> Case Study
+              </a>
+              <a href="#" class="flex-1 text-center px-4 py-2 text-sm font-semibold text-white bg-primary hover:bg-primary-dark rounded-lg transition-all">
+                <i class="fas fa-external-link-alt mr-1"></i> View Campaign
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Social Media -->
+        <div class="project-card glass rounded-2xl overflow-hidden hover-lift transition-all duration-300" data-category="social" data-aos="fade-up" data-aos-delay="100">
+          <div class="h-48 overflow-hidden">
+            <img src="https://picsum.photos/600/400?random=20" alt="Social Media Management" class="w-full h-full object-cover" loading="lazy">
+          </div>
+          <div class="p-6">
+            <span class="inline-block px-3 py-1 text-xs font-semibold text-purple-600 bg-purple-100 dark:bg-purple-900/30 rounded-full mb-3">Social Media</span>
+            <h4 class="text-lg font-bold mb-2">Instagram Content Strategy</h4>
+            <p class="text-sm text-gray-500 dark:text-gray-400 mb-3">Curated a 3-month Instagram content strategy for a lifestyle brand, including Reels, Stories, and carousel posts.</p>
+            <div class="flex flex-wrap gap-1.5 mb-4">
+              <span class="text-xs px-2 py-1 bg-gray-100 dark:bg-gray-800 rounded-md">Content Creation</span>
+              <span class="text-xs px-2 py-1 bg-gray-100 dark:bg-gray-800 rounded-md">Canva</span>
+              <span class="text-xs px-2 py-1 bg-gray-100 dark:bg-gray-800 rounded-md">Analytics</span>
+            </div>
+            <h5 class="text-xs font-semibold text-gray-600 dark:text-gray-400 mb-2">Key Results:</h5>
+            <ul class="text-xs text-gray-500 dark:text-gray-400 space-y-1 mb-4">
+              <li><i class="fas fa-check text-green-500 mr-1"></i> 200% follower growth</li>
+              <li><i class="fas fa-check text-green-500 mr-1"></i> 30 posts designed</li>
+              <li><i class="fas fa-check text-green-500 mr-1"></i> Viral Reel (100K views)</li>
+            </ul>
+            <div class="flex gap-3">
+              <a href="#" class="flex-1 text-center px-4 py-2 text-sm font-semibold text-primary border-2 border-primary/30 hover:border-primary rounded-lg transition-all">
+                <i class="fab fa-instagram mr-1"></i> Portfolio
+              </a>
+              <a href="#" class="flex-1 text-center px-4 py-2 text-sm font-semibold text-white bg-primary hover:bg-primary-dark rounded-lg transition-all">
+                <i class="fas fa-external-link-alt mr-1"></i> View Profile
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Branding -->
+        <div class="project-card glass rounded-2xl overflow-hidden hover-lift transition-all duration-300" data-category="branding" data-aos="fade-up" data-aos-delay="200">
+          <div class="h-48 overflow-hidden">
+            <img src="https://picsum.photos/600/400?random=30" alt="Brand Identity" class="w-full h-full object-cover" loading="lazy">
+          </div>
+          <div class="p-6">
+            <span class="inline-block px-3 py-1 text-xs font-semibold text-pink-600 bg-pink-100 dark:bg-pink-900/30 rounded-full mb-3">Branding</span>
+            <h4 class="text-lg font-bold mb-2">Café Brand Identity Design</h4>
+            <p class="text-sm text-gray-500 dark:text-gray-400 mb-3">Complete brand identity package for a new café, including logo, color palette, typography, and brand guidelines.</p>
+            <div class="flex flex-wrap gap-1.5 mb-4">
+              <span class="text-xs px-2 py-1 bg-gray-100 dark:bg-gray-800 rounded-md">Brand Strategy</span>
+              <span class="text-xs px-2 py-1 bg-gray-100 dark:bg-gray-800 rounded-md">Logo Design</span>
+              <span class="text-xs px-2 py-1 bg-gray-100 dark:bg-gray-800 rounded-md">Canva</span>
+            </div>
+            <h5 class="text-xs font-semibold text-gray-600 dark:text-gray-400 mb-2">Deliverables:</h5>
+            <ul class="text-xs text-gray-500 dark:text-gray-400 space-y-1 mb-4">
+              <li><i class="fas fa-check text-green-500 mr-1"></i> Brand guidelines book</li>
+              <li><i class="fas fa-check text-green-500 mr-1"></i> Logo variations pack</li>
+              <li><i class="fas fa-check text-green-500 mr-1"></i> Social media kit</li>
+            </ul>
+            <div class="flex gap-3">
+              <a href="#" class="flex-1 text-center px-4 py-2 text-sm font-semibold text-primary border-2 border-primary/30 hover:border-primary rounded-lg transition-all">
+                <i class="fas fa-palette mr-1"></i> Brand Book
+              </a>
+              <a href="#" class="flex-1 text-center px-4 py-2 text-sm font-semibold text-white bg-primary hover:bg-primary-dark rounded-lg transition-all">
+                <i class="fas fa-external-link-alt mr-1"></i> Preview
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: Academic -->
+        <div class="project-card glass rounded-2xl overflow-hidden hover-lift transition-all duration-300" data-category="academic" data-aos="fade-up" data-aos-delay="300">
+          <div class="h-48 overflow-hidden">
+            <img src="https://picsum.photos/600/400?random=40" alt="Marketing Research" class="w-full h-full object-cover" loading="lazy">
+          </div>
+          <div class="p-6">
+            <span class="inline-block px-3 py-1 text-xs font-semibold text-green-600 bg-green-100 dark:bg-green-900/30 rounded-full mb-3">Academic</span>
+            <h4 class="text-lg font-bold mb-2">Consumer Behavior Research</h4>
+            <p class="text-sm text-gray-500 dark:text-gray-400 mb-3">A comprehensive research project analyzing Gen Z purchasing behavior on social media platforms for university coursework.</p>
+            <div class="flex flex-wrap gap-1.5 mb-4">
+              <span class="text-xs px-2 py-1 bg-gray-100 dark:bg-gray-800 rounded-md">Market Research</span>
+              <span class="text-xs px-2 py-1 bg-gray-100 dark:bg-gray-800 rounded-md">Survey Analysis</span>
+              <span class="text-xs px-2 py-1 bg-gray-100 dark:bg-gray-800 rounded-md">Data Visualization</span>
+            </div>
+            <h5 class="text-xs font-semibold text-gray-600 dark:text-gray-400 mb-2">Key Findings:</h5>
+            <ul class="text-xs text-gray-500 dark:text-gray-400 space-y-1 mb-4">
+              <li><i class="fas fa-check text-green-500 mr-1"></i> 200+ survey respondents</li>
+              <li><i class="fas fa-check text-green-500 mr-1"></i> 5 key consumer insights</li>
+              <li><i class="fas fa-check text-green-500 mr-1"></i> Grade: A+</li>
+            </ul>
+            <div class="flex gap-3">
+              <a href="#" class="flex-1 text-center px-4 py-2 text-sm font-semibold text-primary border-2 border-primary/30 hover:border-primary rounded-lg transition-all">
+                <i class="fas fa-file-pdf mr-1"></i> Research Paper
+              </a>
+              <a href="#" class="flex-1 text-center px-4 py-2 text-sm font-semibold text-white bg-primary hover:bg-primary-dark rounded-lg transition-all">
+                <i class="fas fa-chart-bar mr-1"></i> Results
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5: Freelance -->
+        <div class="project-card glass rounded-2xl overflow-hidden hover-lift transition-all duration-300" data-category="freelance" data-aos="fade-up" data-aos-delay="400">
+          <div class="h-48 overflow-hidden">
+            <img src="https://picsum.photos/600/400?random=50" alt="Freelance Marketing" class="w-full h-full object-cover" loading="lazy">
+          </div>
+          <div class="p-6">
+            <span class="inline-block px-3 py-1 text-xs font-semibold text-amber-600 bg-amber-100 dark:bg-amber-900/30 rounded-full mb-3">Freelance</span>
+            <h4 class="text-lg font-bold mb-2">Small Biz Social Media Kit</h4>
+            <p class="text-sm text-gray-500 dark:text-gray-400 mb-3">Designed a complete social media marketing kit for a local small business including templates, captions, and content calendar.</p>
+            <div class="flex flex-wrap gap-1.5 mb-4">
+              <span class="text-xs px-2 py-1 bg-gray-100 dark:bg-gray-800 rounded-md">Content Planning</span>
+              <span class="text-xs px-2 py-1 bg-gray-100 dark:bg-gray-800 rounded-md">Copywriting</span>
+              <span class="text-xs px-2 py-1 bg-gray-100 dark:bg-gray-800 rounded-md">Canva Templates</span>
+            </div>
+            <h5 class="text-xs font-semibold text-gray-600 dark:text-gray-400 mb-2">Delivered:</h5>
+            <ul class="text-xs text-gray-500 dark:text-gray-400 space-y-1 mb-4">
+              <li><i class="fas fa-check text-green-500 mr-1"></i> 30-day content calendar</li>
+              <li><i class="fas fa-check text-green-500 mr-1"></i> 50+ Canva templates</li>
+              <li><i class="fas fa-check text-green-500 mr-1"></i> Caption copy bank</li>
+            </ul>
+            <div class="flex gap-3">
+              <a href="#" class="flex-1 text-center px-4 py-2 text-sm font-semibold text-primary border-2 border-primary/30 hover:border-primary rounded-lg transition-all">
+                <i class="fas fa-folder mr-1"></i> Portfolio
+              </a>
+              <a href="#" class="flex-1 text-center px-4 py-2 text-sm font-semibold text-white bg-primary hover:bg-primary-dark rounded-lg transition-all">
+                <i class="fas fa-external-link-alt mr-1"></i> View Work
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6: Campaign -->
+        <div class="project-card glass rounded-2xl overflow-hidden hover-lift transition-all duration-300" data-category="campaign" data-aos="fade-up" data-aos-delay="500">
+          <div class="h-48 overflow-hidden">
+            <img src="https://picsum.photos/600/400?random=60" alt="Digital Marketing Campaign" class="w-full h-full object-cover" loading="lazy">
+          </div>
+          <div class="p-6">
+            <span class="inline-block px-3 py-1 text-xs font-semibold text-primary bg-primary/10 rounded-full mb-3">Campaign</span>
+            <h4 class="text-lg font-bold mb-2">Hari Raya Promo Campaign</h4>
+            <p class="text-sm text-gray-500 dark:text-gray-400 mb-3">Planned and executed a festive season promotional campaign for a fashion retailer across TikTok and Instagram.</p>
+            <div class="flex flex-wrap gap-1.5 mb-4">
+              <span class="text-xs px-2 py-1 bg-gray-100 dark:bg-gray-800 rounded-md">TikTok Strategy</span>
+              <span class="text-xs px-2 py-1 bg-gray-100 dark:bg-gray-800 rounded-md">Influencer Collab</span>
+              <span class="text-xs px-2 py-1 bg-gray-100 dark:bg-gray-800 rounded-md">Email Marketing</span>
+            </div>
+            <h5 class="text-xs font-semibold text-gray-600 dark:text-gray-400 mb-2">Key Results:</h5>
+            <ul class="text-xs text-gray-500 dark:text-gray-400 space-y-1 mb-4">
+              <li><i class="fas fa-check text-green-500 mr-1"></i> 30% sales increase</li>
+              <li><i class="fas fa-check text-green-500 mr-1"></i> 5 influencer partners</li>
+              <li><i class="fas fa-check text-green-500 mr-1"></i> 500K TikTok views</li>
+            </ul>
+            <div class="flex gap-3">
+              <a href="#" class="flex-1 text-center px-4 py-2 text-sm font-semibold text-primary border-2 border-primary/30 hover:border-primary rounded-lg transition-all">
+                <i class="fas fa-file-alt mr-1"></i> Case Study
+              </a>
+              <a href="#" class="flex-1 text-center px-4 py-2 text-sm font-semibold text-white bg-primary hover:bg-primary-dark rounded-lg transition-all">
+                <i class="fas fa-play mr-1"></i> Watch Reel
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- BLOG / INSIGHTS SECTION                       -->
+  <!-- ============================================ -->
+  <section id="blog" class="py-20 lg:py-28 bg-gray-50/50 dark:bg-gray-900/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="text-center mb-16" data-aos="fade-up">
+        <span class="inline-block px-4 py-1.5 text-sm font-semibold text-primary bg-primary/10 rounded-full mb-4">Blog & Insights</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold mb-4">
+          Latest <span class="gradient-text">Insights</span>
+        </h2>
+        <p class="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto text-lg">
+          Thoughts, strategies, and ideas on personal branding, marketing trends, and career growth.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+        <!-- Blog Card 1 -->
+        <article class="blog-card glass rounded-2xl overflow-hidden hover-lift transition-all duration-300" data-aos="fade-up" data-aos-delay="0">
+          <div class="blog-card-img h-48 overflow-hidden relative">
+            <img src="https://picsum.photos/600/400?random=71" alt="Personal Branding" class="w-full h-full object-cover" loading="lazy">
+            <span class="absolute top-4 left-4 px-3 py-1 text-xs font-semibold text-white bg-primary rounded-full">Personal Branding</span>
+          </div>
+          <div class="p-6">
+            <div class="flex items-center gap-4 text-xs text-gray-400 dark:text-gray-500 mb-3">
+              <span><i class="far fa-calendar mr-1"></i> June 15, 2024</span>
+              <span><i class="far fa-clock mr-1"></i> 5 min read</span>
+            </div>
+            <h3 class="text-lg font-bold mb-2 leading-snug hover:text-primary transition-colors">Building a Personal Brand That Stands Out in 2024</h3>
+            <p class="text-sm text-gray-500 dark:text-gray-400 mb-4 line-clamp-3">Discover the key strategies for creating an authentic personal brand that resonates with your target audience and opens doors to new opportunities.</p>
+            <a href="#" class="inline-flex items-center text-sm font-semibold text-primary hover:text-primary-dark transition-colors">
+              Read More <i class="fas fa-arrow-right ml-2 text-xs"></i>
+            </a>
+          </div>
+        </article>
+
+        <!-- Blog Card 2 -->
+        <article class="blog-card glass rounded-2xl overflow-hidden hover-lift transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
+          <div class="blog-card-img h-48 overflow-hidden relative">
+            <img src="https://picsum.photos/600/400?random=72" alt="Sales Strategy" class="w-full h-full object-cover" loading="lazy">
+            <span class="absolute top-4 left-4 px-3 py-1 text-xs font-semibold text-white bg-green-500 rounded-full">Sales Strategy</span>
+          </div>
+          <div class="p-6">
+            <div class="flex items-center gap-4 text-xs text-gray-400 dark:text-gray-500 mb-3">
+              <span><i class="far fa-calendar mr-1"></i> May 28, 2024</span>
+              <span><i class="far fa-clock mr-1"></i> 7 min read</span>
+            </div>
+            <h3 class="text-lg font-bold mb-2 leading-snug hover:text-primary transition-colors">The Psychology Behind Effective Sales Strategies</h3>
+            <p class="text-sm text-gray-500 dark:text-gray-400 mb-4 line-clamp-3">Understanding consumer psychology is the foundation of any successful sales strategy. Learn how to apply psychological principles to boost conversions.</p>
+            <a href="#" class="inline-flex items-center text-sm font-semibold text-primary hover:text-primary-dark transition-colors">
+              Read More <i class="fas fa-arrow-right ml-2 text-xs"></i>
+            </a>
+          </div>
+        </article>
+
+        <!-- Blog Card 3 -->
+        <article class="blog-card glass rounded-2xl overflow-hidden hover-lift transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
+          <div class="blog-card-img h-48 overflow-hidden relative">
+            <img src="https://picsum.photos/600/400?random=73" alt="AI Future" class="w-full h-full object-cover" loading="lazy">
+            <span class="absolute top-4 left-4 px-3 py-1 text-xs font-semibold text-white bg-purple-500 rounded-full">Future of AI</span>
+          </div>
+          <div class="p-6">
+            <div class="flex items-center gap-4 text-xs text-gray-400 dark:text-gray-500 mb-3">
+              <span><i class="far fa-calendar mr-1"></i> April 12, 2024</span>
+              <span><i class="far fa-clock mr-1"></i> 6 min read</span>
+            </div>
+            <h3 class="text-lg font-bold mb-2 leading-snug hover:text-primary transition-colors">How AI is Transforming the Future of Web Development</h3>
+            <p class="text-sm text-gray-500 dark:text-gray-400 mb-4 line-clamp-3">From AI-powered code generation to intelligent design tools, explore how artificial intelligence is reshaping the landscape of web development.</p>
+            <a href="#" class="inline-flex items-center text-sm font-semibold text-primary hover:text-primary-dark transition-colors">
+              Read More <i class="fas fa-arrow-right ml-2 text-xs"></i>
+            </a>
+          </div>
+        </article>
+
+        <!-- Blog Card 4 -->
+        <article class="blog-card glass rounded-2xl overflow-hidden hover-lift transition-all duration-300" data-aos="fade-up" data-aos-delay="300">
+          <div class="blog-card-img h-48 overflow-hidden relative">
+            <img src="https://picsum.photos/600/400?random=74" alt="Marketing Trends" class="w-full h-full object-cover" loading="lazy">
+            <span class="absolute top-4 left-4 px-3 py-1 text-xs font-semibold text-white bg-amber-500 rounded-full">Marketing Trends</span>
+          </div>
+          <div class="p-6">
+            <div class="flex items-center gap-4 text-xs text-gray-400 dark:text-gray-500 mb-3">
+              <span><i class="far fa-calendar mr-1"></i> March 20, 2024</span>
+              <span><i class="far fa-clock mr-1"></i> 4 min read</span>
+            </div>
+            <h3 class="text-lg font-bold mb-2 leading-snug hover:text-primary transition-colors">Top Digital Marketing Trends to Watch This Year</h3>
+            <p class="text-sm text-gray-500 dark:text-gray-400 mb-4 line-clamp-3">Stay ahead of the curve with these emerging digital marketing trends that are set to dominate the industry in 2024 and beyond.</p>
+            <a href="#" class="inline-flex items-center text-sm font-semibold text-primary hover:text-primary-dark transition-colors">
+              Read More <i class="fas fa-arrow-right ml-2 text-xs"></i>
+            </a>
+          </div>
+        </article>
+
+        <!-- Blog Card 5 -->
+        <article class="blog-card glass rounded-2xl overflow-hidden hover-lift transition-all duration-300" data-aos="fade-up" data-aos-delay="400">
+          <div class="blog-card-img h-48 overflow-hidden relative">
+            <img src="https://picsum.photos/600/400?random=75" alt="Digital Marketing" class="w-full h-full object-cover" loading="lazy">
+            <span class="absolute top-4 left-4 px-3 py-1 text-xs font-semibold text-white bg-pink-500 rounded-full">Digital Marketing</span>
+          </div>
+          <div class="p-6">
+            <div class="flex items-center gap-4 text-xs text-gray-400 dark:text-gray-500 mb-3">
+              <span><i class="far fa-calendar mr-1"></i> February 8, 2024</span>
+              <span><i class="far fa-clock mr-1"></i> 8 min read</span>
+            </div>
+            <h3 class="text-lg font-bold mb-2 leading-snug hover:text-primary transition-colors">Modern CSS Techniques Every Developer Should Know</h3>
+            <p class="text-sm text-gray-500 dark:text-gray-400 mb-4 line-clamp-3">Master the latest CSS features including container queries, cascade layers, and modern layout techniques that will level up your frontend skills.</p>
+            <a href="#" class="inline-flex items-center text-sm font-semibold text-primary hover:text-primary-dark transition-colors">
+              Read More <i class="fas fa-arrow-right ml-2 text-xs"></i>
+            </a>
+          </div>
+        </article>
+
+        <!-- Blog Card 6 -->
+        <article class="blog-card glass rounded-2xl overflow-hidden hover-lift transition-all duration-300" data-aos="fade-up" data-aos-delay="500">
+          <div class="blog-card-img h-48 overflow-hidden relative">
+            <img src="https://picsum.photos/600/400?random=76" alt="Career Advice" class="w-full h-full object-cover" loading="lazy">
+            <span class="absolute top-4 left-4 px-3 py-1 text-xs font-semibold text-white bg-teal-500 rounded-full">Career Advice</span>
+          </div>
+          <div class="p-6">
+            <div class="flex items-center gap-4 text-xs text-gray-400 dark:text-gray-500 mb-3">
+              <span><i class="far fa-calendar mr-1"></i> January 15, 2024</span>
+              <span><i class="far fa-clock mr-1"></i> 5 min read</span>
+            </div>
+            <h3 class="text-lg font-bold mb-2 leading-snug hover:text-primary transition-colors">Navigating Your Tech Career as a University Student</h3>
+            <p class="text-sm text-gray-500 dark:text-gray-400 mb-4 line-clamp-3">Practical advice for university students looking to build a successful career in technology while still completing their studies.</p>
+            <a href="#" class="inline-flex items-center text-sm font-semibold text-primary hover:text-primary-dark transition-colors">
+              Read More <i class="fas fa-arrow-right ml-2 text-xs"></i>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- CONTACT SECTION                               -->
+  <!-- ============================================ -->
+  <section id="contact" class="py-20 lg:py-28 bg-white dark:bg-[#0F172A]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="text-center mb-16" data-aos="fade-up">
+        <span class="inline-block px-4 py-1.5 text-sm font-semibold text-primary bg-primary/10 rounded-full mb-4">Contact</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold mb-4">
+          Get In <span class="gradient-text">Touch</span>
+        </h2>
+        <p class="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto text-lg">
+          I'd love to hear from you. Feel free to reach out for collaborations or opportunities.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-10 lg:gap-16">
+        <!-- Contact Info -->
+        <div data-aos="fade-right">
+          <div class="glass rounded-2xl p-8 lg:p-10 hover-lift">
+            <h3 class="text-2xl font-bold mb-8">Contact Information</h3>
+
+            <div class="space-y-6">
+              <!-- Email -->
+              <a href="mailto:niamawar@email.com" class="contact-item flex items-center gap-4 group">
+                <div class="contact-icon">
+                  <i class="fas fa-envelope text-xl text-primary"></i>
+                </div>
+                <div>
+                  <span class="block text-sm text-gray-500 dark:text-gray-400">Email</span>
+                  <span class="font-semibold group-hover:text-primary transition-colors">niamawar@email.com</span>
+                </div>
+              </a>
+
+              <!-- Phone -->
+              <a href="tel:+60123456789" class="contact-item flex items-center gap-4 group">
+                <div class="contact-icon">
+                  <i class="fas fa-phone text-xl text-primary"></i>
+                </div>
+                <div>
+                  <span class="block text-sm text-gray-500 dark:text-gray-400">Phone</span>
+                  <span class="font-semibold group-hover:text-primary transition-colors">+60 12-345 6789</span>
+                </div>
+              </a>
+
+              <!-- Location -->
+              <div class="contact-item flex items-center gap-4">
+                <div class="contact-icon">
+                  <i class="fas fa-map-marker-alt text-xl text-primary"></i>
+                </div>
+                <div>
+                  <span class="block text-sm text-gray-500 dark:text-gray-400">Location</span>
+                  <span class="font-semibold">Kuala Lumpur, Malaysia</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social Links -->
+            <div class="mt-10 pt-8 border-t border-gray-100 dark:border-gray-800">
+              <h4 class="font-semibold mb-4">Connect With Me</h4>
+              <div class="flex gap-3">
+                <a href="#" aria-label="GitHub" class="w-12 h-12 rounded-xl bg-gray-100 dark:bg-gray-800 flex items-center justify-center hover:bg-primary hover:text-white transition-all duration-300 hover:-translate-y-1">
+                  <i class="fab fa-github text-xl"></i>
+                </a>
+                <a href="#" aria-label="LinkedIn" class="w-12 h-12 rounded-xl bg-gray-100 dark:bg-gray-800 flex items-center justify-center hover:bg-primary hover:text-white transition-all duration-300 hover:-translate-y-1">
+                  <i class="fab fa-linkedin-in text-xl"></i>
+                </a>
+                <a href="#" aria-label="Facebook" class="w-12 h-12 rounded-xl bg-gray-100 dark:bg-gray-800 flex items-center justify-center hover:bg-primary hover:text-white transition-all duration-300 hover:-translate-y-1">
+                  <i class="fab fa-facebook-f text-xl"></i>
+                </a>
+                <a href="#" aria-label="Instagram" class="w-12 h-12 rounded-xl bg-gray-100 dark:bg-gray-800 flex items-center justify-center hover:bg-primary hover:text-white transition-all duration-300 hover:-translate-y-1">
+                  <i class="fab fa-instagram text-xl"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Modern Contact Card -->
+        <div data-aos="fade-left">
+          <div class="glass rounded-2xl p-8 lg:p-10 hover-lift h-full flex flex-col justify-center">
+            <div class="text-center">
+              <div class="w-20 h-20 mx-auto mb-6 rounded-2xl bg-primary/10 flex items-center justify-center">
+                <i class="fas fa-paper-plane text-3xl text-primary"></i>
+              </div>
+              <h3 class="text-2xl font-bold mb-3">Let's Work Together</h3>
+              <p class="text-gray-500 dark:text-gray-400 mb-8">
+                I'm currently available for marketing internships, freelance projects, and brand collaborations. Whether you have a campaign idea or just want to connect, feel free to reach out!
+              </p>
+              <div class="flex flex-wrap justify-center gap-4">
+                <a href="mailto:niamawar@email.com" class="inline-flex items-center px-8 py-3.5 text-base font-semibold text-white bg-primary hover:bg-primary-dark rounded-full transition-all duration-300 hover:shadow-xl hover:shadow-primary/25 hover:-translate-y-0.5">
+                  <i class="fas fa-envelope mr-2"></i> Email Me
+                </a>
+                <a href="#" class="inline-flex items-center px-8 py-3.5 text-base font-semibold text-primary border-2 border-primary/30 hover:border-primary rounded-full transition-all duration-300 hover:shadow-lg hover:-translate-y-0.5">
+                  <i class="fas fa-download mr-2"></i> Download CV
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- FOOTER                                        -->
+  <!-- ============================================ -->
+  <footer class="py-12 bg-gray-50 dark:bg-gray-900/50 border-t border-gray-100 dark:border-gray-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-3 gap-8 mb-10">
+        <!-- Brand -->
+        <div>
+          <a href="#home" class="text-2xl font-extrabold gradient-text mb-3 block">NM.</a>
+          <p class="text-sm text-gray-500 dark:text-gray-400 max-w-xs">
+            Marketing Student & Brand Strategist passionate about brand storytelling and creative campaigns.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-semibold mb-4">Quick Links</h4>
+          <ul class="space-y-2 text-sm text-gray-500 dark:text-gray-400">
+            <li><a href="#home" class="hover:text-primary transition-colors">Home</a></li>
+            <li><a href="#about" class="hover:text-primary transition-colors">About</a></li>
+            <li><a href="#resume" class="hover:text-primary transition-colors">Resume</a></li>
+            <li><a href="#portfolio" class="hover:text-primary transition-colors">Portfolio</a></li>
+            <li><a href="#blog" class="hover:text-primary transition-colors">Blog</a></li>
+            <li><a href="#contact" class="hover:text-primary transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Social -->
+        <div>
+          <h4 class="font-semibold mb-4">Follow Me</h4>
+          <div class="flex gap-3 mb-4">
+            <a href="#" aria-label="GitHub" class="w-10 h-10 rounded-lg bg-gray-200 dark:bg-gray-800 flex items-center justify-center hover:bg-primary hover:text-white transition-all text-gray-600 dark:text-gray-400">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="#" aria-label="LinkedIn" class="w-10 h-10 rounded-lg bg-gray-200 dark:bg-gray-800 flex items-center justify-center hover:bg-primary hover:text-white transition-all text-gray-600 dark:text-gray-400">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="#" aria-label="Facebook" class="w-10 h-10 rounded-lg bg-gray-200 dark:bg-gray-800 flex items-center justify-center hover:bg-primary hover:text-white transition-all text-gray-600 dark:text-gray-400">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="#" aria-label="Instagram" class="w-10 h-10 rounded-lg bg-gray-200 dark:bg-gray-800 flex items-center justify-center hover:bg-primary hover:text-white transition-all text-gray-600 dark:text-gray-400">
+              <i class="fab fa-instagram"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="pt-8 border-t border-gray-200 dark:border-gray-800 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-sm text-gray-500 dark:text-gray-400">
+          &copy; <span id="current-year">2024</span> Nia Mawar. All rights reserved.
+        </p>
+        <p class="text-sm text-gray-500 dark:text-gray-400">
+          Built with <i class="fas fa-heart text-red-500 mx-1"></i> for MKT572 Personal Branding Portfolio
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================ -->
+  <!-- BACK TO TOP BUTTON                            -->
+  <!-- ============================================ -->
+  <button id="back-to-top" aria-label="Back to top" class="fixed bottom-8 right-8 z-40 w-12 h-12 bg-primary hover:bg-primary-dark text-white rounded-full shadow-lg hover:shadow-xl transition-all duration-300 flex items-center justify-center">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- ============================================ -->
+  <!-- SCRIPTS                                       -->
+  <!-- ============================================ -->
+
+  <!-- AOS Animation Library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+  <!-- Custom JavaScript Modules -->
+  <script src="js/theme.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/portfolio-filter.js"></script>
+  <script src="js/counter.js"></script>
+  <script src="js/main.js"></script>
+
+  <!-- Fix: Sync mobile theme toggle with desktop -->
+  <script>
+    // Connect mobile theme toggle to the same ThemeManager
+    document.addEventListener('DOMContentLoaded', () => {
+      const mobileToggle = document.getElementById('theme-toggle-mobile');
+      const mobileIcon = document.getElementById('theme-icon-mobile');
+      const desktopToggle = document.getElementById('theme-toggle');
+
+      if (mobileToggle) {
+        mobileToggle.addEventListener('click', () => {
+          desktopToggle.click();
+        });
+      }
+
+      // Sync mobile icon with desktop
+      const observer = new MutationObserver(() => {
+        const desktopIcon = document.getElementById('theme-icon');
+        if (mobileIcon && desktopIcon) {
+          mobileIcon.className = desktopIcon.className;
+        }
+      });
+      const desktopIcon = document.getElementById('theme-icon');
+      if (desktopIcon) {
+        observer.observe(desktopIcon, { attributes: true, attributeFilter: ['class'] });
+      }
+    });
+  </script>
+</body>
+</html>
